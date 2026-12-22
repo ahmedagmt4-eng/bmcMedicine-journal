@@ -87,3 +87,58 @@
  .platform-home .publish-resources{grid-template-columns:1fr}
  .platform-home .page-content h2{font-size:22px}
 }
+
+/* BMC Medicine articles index — Springer Nature Link visual system */
+.bmc-articles-page{background:#fff;color:#202a31;font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+.sn-announcement{height:35px;display:flex;justify-content:center;align-items:center;background:#f8fafb;border-bottom:2px solid #08748a;font-size:11px;color:#42545c}
+.sn-announcement a{text-decoration:underline;font-weight:700;color:#263e48;margin-left:4px}
+.sn-main-header{height:56px;padding:0 max(calc((100% - 1240px)/2),22px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #d9e0e4}
+.sn-wordmark{font-size:19px;color:#143c4b;letter-spacing:-.5px}.sn-wordmark b{font-weight:900;letter-spacing:.3px}.sn-main-header>a:last-child{font-size:11px;color:#243c47}
+.sn-global-nav{height:48px;display:flex;align-items:center;gap:30px;padding:0 max(calc((100% - 1240px)/2),22px);border-bottom:1px solid #cdd9de;font-size:11px;font-weight:700;color:#334750}
+.sn-global-nav a:hover,.sn-global-nav button:hover{color:#00728b;text-decoration:underline}.sn-global-nav button{display:flex;align-items:center;gap:7px;border:0;border-left:1px solid #d5dfe3;padding:0 0 0 18px;background:white;font-size:11px;font-weight:700;color:inherit}
+.bmc-journal-banner{background:linear-gradient(110deg,#596900,#687900 60%,#526300);color:white}
+.bmc-banner-inner{max-width:1240px;margin:auto;min-height:210px;padding:18px 22px;display:flex;align-items:center;gap:20px;position:relative}
+.bmc-cover-placeholder{width:108px;height:145px;background:#f6f4e9;color:#194c5a;box-shadow:0 2px 8px #17260050;border-radius:3px;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:14px;line-height:1.1;text-align:center;border:5px solid #fff}
+.bmc-cover-placeholder strong{font-family:Georgia,serif;font-size:19px;color:#4d6500;margin-top:7px}
+.bmc-banner-title{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.bmc-breadcrumb{font-size:11px;color:#eef1d8;margin-bottom:14px}.bmc-breadcrumb a{text-decoration:underline}
+.bmc-banner-title h1{font-size:29px;margin:0 0 14px;font-weight:700;letter-spacing:-.5px}.bmc-banner-title>span{font-size:10px;margin-bottom:4px}.bmc-banner-title>b{font-size:12px;text-decoration:underline}
+.bmc-banner-actions{display:flex;gap:26px;margin-top:19px;font-size:11px;font-weight:700}.bmc-banner-actions a:first-child{background:white;color:#31474d;border-radius:24px;padding:10px 17px}.bmc-banner-actions a:last-child{align-self:center}
+.bmc-brand-mark{margin-left:auto;align-self:flex-start;font-size:21px;font-weight:800;letter-spacing:-1px}
+.bmc-institution{height:43px;background:#495b00;color:#f4f5e7;display:flex;align-items:center;padding:0 max(calc((100% - 1240px)/2),22px);font-size:10px;font-weight:600}.bmc-institution a{text-decoration:underline}
+.bmc-journal-tabs{height:47px;display:flex;align-items:stretch;gap:32px;padding:0 max(calc((100% - 1240px)/2),22px);border-bottom:1px solid #d3dfe3;background:white;font-size:11px;font-weight:700;color:#354a53}
+.bmc-tab{position:relative;display:flex;align-items:center}.bmc-tab>a{height:100%;display:flex;align-items:center}.bmc-tab-menu{display:none;position:absolute;top:100%;left:-12px;z-index:5;width:220px;background:#fff;box-shadow:0 5px 14px #102b382b;border:1px solid #dce4e7;padding:6px 0}
+.bmc-tab:hover .bmc-tab-menu,.bmc-tab:focus-within .bmc-tab-menu{display:block}.bmc-tab-menu a{display:block;padding:11px 15px;font-size:11px;font-weight:500}.bmc-tab-menu a:hover{background:#eaf4f8;color:#006b85}
+.bmc-article-content{max-width:1240px;margin:0 auto;padding:30px 22px 54px}
+.bmc-article-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.bmc-crumb-small{font-size:11px;color:#66777e;margin-bottom:18px}.bmc-crumb-small a{text-decoration:underline}.bmc-article-heading h2{font-size:25px;margin:0;font-weight:700}.bmc-brand-mini{font-size:19px;font-weight:800;color:#173d4b}
+.bmc-search-all{height:44px;display:flex;align-items:center;gap:11px;background:#eaf4f9;border-left:5px solid #36a4c3;padding:0 14px;margin-bottom:22px;color:#45616b}
+.bmc-search-all input{flex:1;min-width:0;background:transparent;border:0;outline:0;font-size:12px;color:#20343c}.bmc-search-all input::placeholder{color:#416b7b}.bmc-search-all button{border:0;background:none;color:#00647e;display:flex}
+.bmc-filter-toggle{display:none}
+.bmc-filter-panel{background:#eaf3f8;border:1px solid #dce9ee;padding:20px 22px 17px;display:grid;grid-template-columns:1fr 1fr auto;gap:26px;align-items:end;margin-bottom:17px}
+.bmc-filter-panel b{display:block;font-size:12px;margin-bottom:12px}.bmc-filter-panel label{display:block;font-size:11px;font-weight:600;margin:9px 0 6px}.bmc-filter-panel select{display:block;width:190px;height:34px;background:#fff;border:1px solid #899da6;border-radius:2px;padding:0 9px;margin-top:7px;font-size:11px}.bmc-filter-panel .bmc-check{display:flex;align-items:center;gap:8px;font-weight:400}.bmc-sort{border-left:1px solid #d2e0e6;padding-left:24px}.bmc-sort>div{display:flex;gap:22px}.bmc-sort>div label{display:flex;align-items:center;gap:5px}.bmc-update-button{background:#006985;color:#fff;border:0;border-radius:22px;padding:11px 17px;font-size:11px;font-weight:700;white-space:nowrap}
+.bmc-results-count{font-size:11px;color:#53636a;padding:0 0 12px;border-bottom:1px solid #dbe2e5}
+.bmc-article-list{border-bottom:1px solid #dce3e6}
+.bmc-article-row{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:19px 0 17px;border-bottom:1px solid #dce3e6;min-height:112px}
+.bmc-article-copy{min-width:0}.bmc-article-title{display:block;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.27;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;color:#20272a;max-width:940px}
+.bmc-article-title:hover{color:#00647b}.bmc-authors{font-size:11px;color:#4d5b61;margin:9px 0 6px}.bmc-article-meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font-size:10px;color:#39494f}.bmc-article-meta span{border-left:1px solid #aebbc0;padding-left:9px}.bmc-article-meta b{font-weight:700}
+.bmc-collection{display:flex;align-items:flex-start;gap:9px;margin-top:12px;font-size:11px;color:#4d5b61;line-height:1.65}.bmc-collection svg{color:#617780;flex-shrink:0}.bmc-collection a{text-decoration:underline;color:#315c6d}
+.bmc-doi{display:flex;align-items:center;gap:5px;font-size:10px;color:#64747b;margin-top:8px}.bmc-doi a{color:#00657d;text-decoration:underline;display:inline-flex;align-items:center;gap:4px}
+.bmc-pagination{display:flex;align-items:center;justify-content:center;gap:15px;padding:26px 0}.bmc-pagination button{background:white;border:0;text-decoration:underline;color:#243a42;padding:10px 13px;font-size:12px}.bmc-pagination button:first-child{background:#006a86;color:white;border-radius:4px;text-decoration:none}.bmc-pagination button:disabled{opacity:1;cursor:default}
+.bmc-data-note{font-size:10px;color:#718087;line-height:1.6;max-width:800px;margin:0 auto;text-align:center}
+.sn-platform-footer{background:#00394f;color:#eef5f7;padding:34px max(calc((100% - 1240px)/2),22px) 24px}
+.sn-footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:35px;max-width:1240px;margin:auto}.sn-footer-grid h3{font-size:15px;margin:0 0 15px}.sn-footer-grid a{display:block;font-size:11px;margin:0 0 11px;text-decoration:underline;color:#e2edf0}.sn-footer-legal{max-width:1240px;margin:30px auto 0;border-top:1px solid #67818b;padding-top:18px;font-size:10px;line-height:1.8;color:#d8e5e9}.sn-footer-legal b{font-size:15px}
+@media(min-width:900px){.bmc-article-row{grid-template-columns:minmax(0,1fr)}.bmc-article-title{font-size:19px}}
+@media(max-width:700px){
+ .sn-announcement{height:auto;min-height:34px;padding:7px 10px;font-size:9px;text-align:center;line-height:1.4}
+ .sn-main-header{height:49px;padding:0 12px}.sn-wordmark{font-size:16px}
+ .sn-global-nav{height:42px;padding:0 12px;gap:15px;overflow-x:auto;white-space:nowrap;font-size:9px}.sn-global-nav button{font-size:9px;padding-left:10px}
+ .bmc-banner-inner{min-height:160px;padding:13px 12px;gap:12px}.bmc-cover-placeholder{width:76px;height:112px;font-size:11px;border-width:4px}.bmc-cover-placeholder strong{font-size:15px}.bmc-banner-title h1{font-size:23px}.bmc-breadcrumb{font-size:9px;margin-bottom:10px}.bmc-banner-title>span{font-size:9px}.bmc-banner-title>b{font-size:10px}.bmc-banner-actions{gap:12px;margin-top:13px;font-size:9px}.bmc-banner-actions a:first-child{padding:8px 10px}.bmc-brand-mark{font-size:14px}
+ .bmc-institution{height:auto;min-height:36px;padding:7px 12px;font-size:9px;line-height:1.4}
+ .bmc-journal-tabs{height:43px;padding:0 12px;gap:17px;overflow:visible;white-space:nowrap;font-size:9px;overflow-x:auto}
+ .bmc-article-content{padding:22px 12px 35px}.bmc-article-heading{margin-bottom:13px}.bmc-crumb-small{font-size:9px;margin-bottom:13px}.bmc-article-heading h2{font-size:22px}
+ .bmc-search-all{height:42px;margin-bottom:13px;padding:0 10px}.bmc-search-all input{font-size:11px}
+ .bmc-filter-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;background:#eaf3f8;border:1px solid #dce9ee;padding:12px;font-size:11px;font-weight:700;color:#334c56}
+ .bmc-filter-panel{display:none;grid-template-columns:1fr;gap:12px;padding:15px;margin-bottom:14px}.bmc-filter-panel.filters-open{display:grid}.bmc-filter-panel b{margin-bottom:8px}.bmc-filter-panel select{width:100%;max-width:260px}.bmc-sort{border-left:0;border-top:1px solid #d2e0e6;padding:12px 0 0}.bmc-update-button{justify-self:start}
+ .bmc-results-count{font-size:10px;padding-top:12px}.bmc-article-row{padding:16px 0 15px;min-height:0}.bmc-article-title{font-size:16px;line-height:1.28}.bmc-authors{font-size:10px;line-height:1.5;margin:8px 0 6px}.bmc-article-meta{font-size:9px;gap:6px}.bmc-article-meta span{padding-left:6px}.bmc-collection{font-size:10px;margin-top:9px}.bmc-doi{font-size:9px;flex-wrap:wrap}
+ .bmc-pagination{gap:7px;padding:19px 0}.sn-platform-footer{padding:27px 12px 20px}.sn-footer-grid{grid-template-columns:repeat(2,1fr);gap:22px 17px}.sn-footer-grid h3{font-size:13px}.sn-footer-grid a{font-size:10px}.sn-footer-legal{font-size:9px;margin-top:23px}
+}
