@@ -519,3 +519,47 @@
  .sn-footer-links a{font-size:10px}
  .sn-footer-brand{font-size:16px}
 }
+
+
+/* Header fidelity pass: Springer Nature Link journal masthead */
+.sn-main-header{
+ height:56px!important;
+ padding:0 max(calc((100% - 1240px)/2),22px)!important;
+ border-top:3px solid #08798a;
+ border-bottom:1px solid #d6dfe3!important;
+ background:#fff;
+}
+.sn-wordmark{
+ display:flex;align-items:baseline;gap:5px;
+ color:#24444e!important;font-family:Arial,Helvetica,sans-serif;
+ font-size:19px!important;letter-spacing:-.45px!important;
+ line-height:1!important;
+}
+.sn-wordmark b{font-size:18px!important;font-weight:900!important;letter-spacing:.05px!important;color:#164b5a!important}
+.sn-main-header>a:last-child{font-size:11px!important;color:#263a42!important;font-weight:600}
+.sn-global-nav{
+ height:47px!important;
+ gap:0!important;
+ padding:0 max(calc((100% - 1240px)/2),22px)!important;
+ border-bottom:1px solid #cfd9de!important;
+ font-size:11px!important;
+}
+.sn-global-nav>a,.sn-global-nav>button{
+ height:100%;display:flex;align-items:center;gap:7px;
+ padding:0 16px!important;color:#283c44!important;
+ font-size:11px!important;font-weight:600!important;
+ white-space:nowrap;
+}
+.sn-global-nav>a:first-child{padding-left:0!important}
+.sn-global-nav>button{border-left:1px solid #d5dfe3!important;padding-left:17px!important}
+.sn-global-nav>a svg,.sn-global-nav>button svg{color:#354c55;stroke-width:1.8}
+.sn-global-nav>a:hover,.sn-global-nav>button:hover{color:#006b83!important;text-decoration:underline}
+@media(max-width:700px){
+ .sn-main-header{height:49px!important;padding:0 12px!important}
+ .sn-wordmark{font-size:16px!important}
+ .sn-wordmark b{font-size:15px!important}
+ .sn-global-nav{height:43px!important;padding:0 10px!important;gap:0!important;overflow-x:auto!important}
+ .sn-global-nav>a,.sn-global-nav>button{font-size:9px!important;padding:0 10px!important;gap:5px}
+ .sn-global-nav>button{padding-left:11px!important}
+ .sn-global-nav svg{width:14px;height:14px}
+}
