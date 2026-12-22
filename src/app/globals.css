@@ -188,3 +188,66 @@
 .volume-row p{margin:0}
 .volume-row>a{flex-shrink:0}
 @media(max-width:700px){.collection-grid{grid-template-columns:1fr}.collection-card{min-height:165px;padding:16px}.volume-row{align-items:flex-start;padding:16px 3px}.volume-row h3{font-size:17px}.volume-row>a{font-size:10px}}
+
+/* Reference-matched BMC Medicine journal landing page */
+.bmc-logo{display:flex;align-items:center;gap:7px;font-size:25px;font-weight:800;letter-spacing:-1px;color:#12384b}
+.bmc-symbol{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:linear-gradient(135deg,#00a6a8 0 48%,#f0d900 49% 100%);color:#12384b;font-size:19px;line-height:1}
+.bmc-journal-banner{background:linear-gradient(105deg,#657900 0%,#526600 56%,#536600 100%)}
+.bmc-banner-inner{min-height:220px;gap:18px}
+.bmc-cover-art{position:relative;overflow:hidden;justify-content:flex-start;align-items:flex-start;padding:9px 8px;width:112px;height:155px;border:2px solid #e6e6d9;border-radius:2px;background:radial-gradient(ellipse at 53% 30%,#29120f 0 23%,transparent 24%),radial-gradient(ellipse at 47% 68%,#79352d 0 27%,transparent 28%),linear-gradient(145deg,#fffdf4,#eee9d8);box-shadow:0 2px 6px #1d2b1238}
+.cover-bmc{font-family:Arial,sans-serif;font-size:8px;font-weight:900;color:#12374a;z-index:2}
+.cover-heart{position:absolute;width:102px;height:119px;left:3px;top:21px;opacity:.82;background:repeating-radial-gradient(ellipse at 50% 45%,transparent 0 5px,#753b32 6px 7px,transparent 8px 11px);clip-path:polygon(50% 0,85% 12%,100% 38%,88% 75%,55% 100%,20% 82%,0 45%,15% 15%);transform:rotate(-8deg)}
+.cover-label{position:absolute;z-index:3;left:20px;right:6px;top:62px;background:#e5e500;color:#273d39;padding:7px 5px;font-size:13px;font-weight:800;line-height:1.05;box-shadow:0 0 0 1px #d5d500}
+.bmc-cover-art small{position:absolute;bottom:5px;right:4px;font-size:5px;color:#32444a}
+.bmc-brand-mark{font-size:22px;letter-spacing:-1.2px;display:flex;align-items:center;gap:5px}
+.bmc-brand-mark:before{content:"";display:inline-block;width:18px;height:18px;background:linear-gradient(135deg,#00a5a8 0 48%,#e6d900 49% 100%)}
+.overview-band{background:#eaf4fa;padding:39px 0 42px}
+.overview-layout{max-width:1240px;grid-template-columns:minmax(0,1.8fr) minmax(250px,.82fr);gap:70px}
+.overview-copy h1{font-size:25px;line-height:1.2;margin:0 0 17px;font-weight:700}
+.overview-copy p{font-size:13px;line-height:1.55;color:#26343a;max-width:780px;margin:0 0 12px}
+.metrics{background:transparent;border:0;border-radius:0;padding:0;box-shadow:none}
+.metrics h2{font-size:14px;border-bottom:1px solid #d5e3e9;padding:0 0 12px;margin:0 0 3px}
+.metric-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid #d5e3e9;font-size:11px}
+.metric-row b{font-size:12px;white-space:nowrap}
+.metrics-note{font-size:9px;color:#6d7d82;line-height:1.4}
+.editor{display:flex;align-items:center;gap:10px;border-top:1px solid #d8e4e8;padding-top:14px;margin-top:15px;font-size:11px}
+.editor-avatar{display:none}
+.editor>a{margin-left:0}
+.section-block{padding-top:42px;padding-bottom:42px}
+.section-heading h2{font-size:22px}
+.highlight-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.highlight-card{border:1px solid #dbe4e8;border-radius:4px;overflow:hidden;background:#fff;box-shadow:0 1px 2px #16323d12}
+.highlight-image{height:150px;background-size:cover;background-position:center}
+.highlight-text{padding:15px}
+.highlight-text h3{font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.25}
+.call-section{background:#f0f6fa}
+.call-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.latest-row{border-bottom:1px solid #dbe3e7;padding:18px 0}
+.latest-thumb{width:130px;height:84px;border-radius:3px}
+.update-section{background:#f4f8fa}
+.journal-info{background:#f8fafb;padding:42px 0}
+.newsletter{background:#eaf4f8}
+.site-footer{background:#00384f}
+@media(max-width:700px){
+ .bmc-banner-inner{min-height:174px;align-items:center}
+ .bmc-cover-art{width:78px;height:116px;flex:0 0 78px;padding:6px}
+ .cover-bmc{font-size:6px}.cover-heart{width:72px;height:88px;top:17px;left:1px}.cover-label{top:49px;left:14px;font-size:10px;padding:5px 3px}.bmc-cover-art small{font-size:4px}
+ .bmc-brand-mark{font-size:13px;position:absolute;right:13px;top:14px}.bmc-brand-mark:before{width:12px;height:12px}
+ .bmc-banner-title h1{font-size:24px}
+ .overview-band{padding:25px 0 28px}
+ .overview-layout{grid-template-columns:1fr;gap:24px}
+ .overview-copy h1{font-size:21px;margin-bottom:12px}
+ .overview-copy p{font-size:11px;line-height:1.48}
+ .metrics h2{font-size:12px}
+ .metric-row{font-size:10px;padding:9px 0}
+ .metric-row b{font-size:11px}
+ .section-block{padding-top:27px;padding-bottom:27px}
+ .section-heading h2{font-size:19px}
+ .highlight-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .highlight-image{height:85px}
+ .highlight-text{padding:9px}
+ .highlight-text h3{font-size:13px;line-height:1.22}
+ .highlight-text p{font-size:10px;line-height:1.4}
+ .call-grid{grid-template-columns:1fr}
+ .latest-thumb{width:82px;height:65px}
+}
