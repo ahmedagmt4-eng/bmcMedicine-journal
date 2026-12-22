@@ -19,4 +19,4 @@ export const articles:ArticleRecord[]=[
 {title:"Association between handgrip strength and incident venous thromboembolism in UK Biobank",authors:"Chenyu Zhao, Yanhua Liu, Jun Dai",type:"Research",date:"09 December 2026",volume:"24",url:"https://link.springer.com/journal/12916/articles"},
 {title:"The efficacy of fluoxetine for depression in children and adolescents in the four meta-analyses that inform clinical guidelines",authors:"Richard Lyus, Martin Plöderl, Florian Naudet",type:"Debate",date:"08 December 2026",volume:"24",url:"https://link.springer.com/journal/12916/articles",collection:"Child and adolescent psychiatry"}
 ];
-export function articleSlug(title:string){return title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
+export function articleSlug(title:string){if(title.startsWith("Survivor-Centred Social Work Responses"))return "survivor-centred-social-work-ipv-healthcare";return title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
