@@ -31,7 +31,7 @@ export default function Home(){
   <div className="sn-global-nav"><Link href="/journal-finder">Find a journal</Link><Link href="/publish">Publish with us</Link><Link href="/track-research">Track your research</Link><button onClick={()=>setSearchOpen(!searchOpen)}><Search size={17}/> Search</button><Link href="/saved-research">♧ Saved research</Link><Link href="/cart">🛒 Cart</Link></div>
   {searchOpen&&<div className="search-panel"><div className="wide search-inner"><Search size={20}/><input autoFocus placeholder="Search by keyword or author" value={query} onChange={e=>setQuery(e.target.value)}/><button onClick={()=>setSearchOpen(false)}>Close</button></div>{query&&<div className="wide search-results">{filtered.map(a=><a href="#latest" key={a.title}>{a.title}</a>)}</div>}</div>}
   <section className="bmc-journal-banner"><div className="bmc-banner-inner">
-    <div className="bmc-cover-photo bmc-cover-art" role="img" aria-label="BMC Medicine journal cover"><div className="cover-bmc">◩ BMC</div><div className="cover-heart"></div><div className="cover-label">BMC<br/>Medicine</div><small>Part of Springer Nature</small></div>
+    <div className="bmc-cover-photo"><img src="https://www.booksci.cn/Content/Literature/img/98fcc035-9705-4a53-9ac6-875925f5a797.png" alt="BMC Medicine journal cover" /></div>
     <div className="bmc-banner-title"><div className="bmc-breadcrumb"><Link href="/">Home</Link> › BMC Medicine</div><h1>BMC Medicine</h1><span>Publishing model</span><b>Open access</b><div className="bmc-banner-actions"><Link href="/submit">Submit your manuscript <ArrowUpRight size={16}/></Link><a href="#save">♧ Save journal</a></div></div>
     <div className="bmc-brand-mark">BMC</div>
   </div></section>
