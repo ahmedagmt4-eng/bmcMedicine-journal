@@ -358,3 +358,37 @@
  .latest-thumb{width:72px;height:62px}
  .update-section{padding:27px 0}
 }
+
+/* Home page final responsive alignment */
+.bmc-banner-inner{min-height:232px;align-items:center}
+.bmc-cover-photo.bmc-cover-art{position:relative;display:block;flex:0 0 110px;width:110px;height:155px;overflow:hidden;border:2px solid #e8e6d8;border-radius:3px;background:linear-gradient(145deg,#fffdf6,#eee9dc);box-shadow:0 2px 7px #1d2a2445}
+.bmc-cover-photo .cover-bmc{position:absolute;left:8px;top:7px;z-index:3;font:900 8px Arial,sans-serif;color:#12374a}
+.bmc-cover-photo .cover-heart{position:absolute;left:3px;top:22px;width:101px;height:121px;opacity:.92;background:repeating-radial-gradient(ellipse at 50% 45%,transparent 0 3px,#6e302b 4px 5px,transparent 6px 8px),radial-gradient(ellipse at 50% 28%,#381513 0 20%,transparent 21%);clip-path:polygon(50% 0,85% 12%,100% 38%,88% 75%,55% 100%,20% 82%,0 45%,15% 15%);transform:rotate(-8deg)}
+.bmc-cover-photo .cover-label{position:absolute;z-index:4;left:20px;right:5px;top:61px;background:#e4e500;color:#263d39;padding:8px 5px;font:800 13px/1.05 Arial,sans-serif}
+.bmc-cover-photo small{position:absolute;z-index:4;bottom:5px;right:4px;font:5px Arial,sans-serif;color:#32444a}
+.bmc-tabs-inner{display:flex;align-items:stretch;justify-content:space-between;gap:0;min-width:0}
+.bmc-tabs-links{display:flex;align-items:stretch;gap:30px;min-width:0}
+.bmc-tabs-links>.bmc-tab,.bmc-tabs-links>a{flex:0 0 auto}
+.bmc-tab-menu-button{display:none}
+.bmc-highlights .highlight-card{min-height:270px}
+.bmc-highlights .highlight-image{height:122px}
+.bmc-highlight-layout{grid-template-columns:minmax(0,2fr) minmax(230px,.95fr);gap:44px}
+.bmc-alert-card{align-self:start;margin-top:4px}
+@media(max-width:700px){
+ .bmc-banner-inner{min-height:174px;align-items:center}
+ .bmc-cover-photo.bmc-cover-art{flex-basis:78px;width:78px;height:112px}
+ .bmc-cover-photo .cover-bmc{font-size:6px;left:5px;top:5px}
+ .bmc-cover-photo .cover-heart{width:72px;height:88px;top:17px;left:1px}
+ .bmc-cover-photo .cover-label{top:48px;left:14px;font-size:10px;padding:5px 3px}
+ .bmc-cover-photo small{font-size:4px}
+ .bmc-tabs-inner{justify-content:flex-start;gap:0;min-width:0}
+ .bmc-tabs-links{gap:18px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;flex:1}
+ .bmc-tabs-links::-webkit-scrollbar{display:none}
+ .bmc-tabs-links>.bmc-tab>button,.bmc-tabs-links>a{font-size:9px}
+ .bmc-tab-menu-button{display:flex;align-items:center;justify-content:center;flex:0 0 30px;height:100%;border:0;background:#fff;color:#344b54}
+ .bmc-journal-tabs{overflow:hidden}
+ .bmc-highlights .highlight-card{min-height:0}
+ .bmc-highlights .highlight-image{height:75px}
+ .bmc-highlight-layout{grid-template-columns:1fr;gap:15px}
+ .bmc-alert-card{margin-top:0}
+}
