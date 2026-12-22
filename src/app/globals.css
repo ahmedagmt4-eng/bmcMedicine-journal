@@ -563,3 +563,35 @@
  .sn-global-nav>button{padding-left:11px!important}
  .sn-global-nav svg{width:14px;height:14px}
 }
+
+
+/* Mobile screenshot-matched dimensions: Springer Nature Link reference */
+@media(max-width:700px){
+ .sn-announcement{min-height:39px!important;height:39px!important;padding:5px 8px!important;font-size:10px!important;line-height:1.35!important;font-weight:600}
+ .sn-main-header{height:51px!important;padding:0 10px!important;border-top-width:3px!important}
+ .sn-wordmark{font-size:19px!important;letter-spacing:-.45px!important;gap:4px!important}
+ .sn-wordmark b{font-size:18px!important;letter-spacing:.05px!important;font-weight:900!important}
+ .sn-main-header>a:last-child{font-size:11px!important}
+ .sn-global-nav{height:45px!important;padding:0 10px!important;gap:0!important;overflow-x:auto!important}
+ .sn-global-nav>a,.sn-global-nav>button{font-size:10px!important;padding:0 10px!important;gap:6px!important}
+ .sn-global-nav>a:first-child{padding-left:0!important}
+ .sn-global-nav svg{width:15px!important;height:15px!important}
+ .bmc-banner-inner{min-height:232px!important;padding:15px 11px!important;gap:17px!important;align-items:center!important}
+ .bmc-cover-photo{width:110px!important;height:155px!important;flex:0 0 110px!important}
+ .bmc-banner-title{padding-top:0!important}
+ .bmc-breadcrumb{font-size:11px!important;margin-bottom:15px!important}
+ .bmc-banner-title h1{font-size:29px!important;line-height:1.15!important;margin:0 0 16px!important;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+ .bmc-banner-title>span{font-size:10px!important;margin-bottom:5px!important}
+ .bmc-banner-title>b{font-size:12px!important}
+ .bmc-banner-actions{gap:23px!important;margin-top:18px!important;font-size:11px!important}
+ .bmc-banner-actions a:first-child{padding:9px 17px!important;gap:7px!important}
+ .bmc-brand-mark{font-size:20px!important;right:11px!important;top:15px!important}
+ .bmc-brand-mark:before{width:16px!important;height:16px!important}
+ .bmc-institution{min-height:49px!important;height:auto!important;padding:7px 11px!important;font-size:10px!important;line-height:1.4!important}
+ .bmc-institution>span{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+ .bmc-institution svg{flex:0 0 auto}
+ .bmc-journal-tabs{height:45px!important}
+ .bmc-tabs-inner{padding:0 16px!important;gap:0!important}
+ .bmc-tabs-links{gap:23px!important}
+ .bmc-tabs-links .bmc-tab>button,.bmc-tabs-links>a{font-size:10px!important}
+}
