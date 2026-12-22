@@ -1,28 +1,28 @@
-# BMC Medicine Journal — Platform Prototype
+# BMC Medicine Journal — Static Website Prototype
 
-Independent academic journal platform prototype built with Next.js, TypeScript, React and Supabase. The layout is inspired by common scholarly journal websites and the reference page, while using an independent implementation and visual identity.
+A static academic journal website prototype built with Next.js, TypeScript and React. The content is maintained directly in the GitHub repository; Vercel can deploy each commit automatically.
 
-## Current features
-- Responsive journal landing page, overview, article highlights and journal information
-- Articles, about, author information and journal updates pages
-- Supabase browser/server client foundations
-- Registration and sign-in pages
-- Author dashboard and metadata submission workflow
-- PostgreSQL schema and initial row-level security policies
+## Project setup
+- Next.js 15 / React 19
+- No database
+- No authentication or user accounts
+- No Supabase integration
+- Static content and files are served from the repository
 
-## Local setup
+## Run locally
 1. Install Node.js 20 or newer.
-2. Run npm install.
-3. Create a Supabase project.
-4. In the Supabase SQL Editor, run database/schema.sql first, then database/security-hardening.sql.
-5. Copy .env.example to .env.local and fill in the Supabase project URL and anon/publishable key.
-6. In Supabase Authentication URL settings, set the local Site URL to http://localhost:3000 and add http://localhost:3000/auth/callback to Redirect URLs.
-7. Run npm run dev and open http://localhost:3000.
+2. Run `npm install`.
+3. Run `npm run dev`.
+4. Open `http://localhost:3000`.
 
-## Important security and production notes
-- Do not commit .env.local, service-role keys, database passwords, or private manuscripts.
-- New registrations receive the author role. Promote the first administrator manually from the Supabase SQL editor using the trusted user's auth UUID.
-- Review and test all row-level security policies before production deployment.
-- File upload, reviewer assignment UI, editorial decisions, email notifications and production monitoring are not yet connected.
-- Sample article records and journal details are placeholders. Do not treat them as real publications or verified metrics.
-- This is an independent prototype and is not affiliated with Springer Nature or BioMed Central. Do not use their trademarks, logo, or claim their indexing status.
+## Add an article
+1. Upload the article PDF to `public/articles/`.
+2. Add or edit the article record in the relevant page/data file under `src/`.
+3. Set the PDF path to `/articles/your-file-name.pdf`.
+4. Commit and push to the `main` branch. Vercel will deploy from GitHub if the repository is connected.
+
+## Add images
+Place image files in `public/images/` and reference them with paths such as `/images/cover.jpg`.
+
+## Important project status
+This is a static design and navigation prototype. Sample article titles, author names, dates, metrics, identifiers and editorial notices are illustrative unless replaced with verified information. The website does not currently provide manuscript intake, peer review, editorial accounts, indexing, journal accreditation or DOI registration. Do not represent sample records as actual publications or claim an indexing status without official evidence. Use of third-party names, logos and content must remain within the permissions and project scope that apply to you.
