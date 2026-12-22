@@ -52,13 +52,13 @@ export default function ArticleDoiLandingPage() {
               <h2>Article identifier</h2>
               <p className="bmc-citation">DOI: <strong>10.0000/LSBMC.2025.001</strong></p>
             </div>
-            <div className="bmc-detail-actions"><a href={pdf} target="_blank" rel="noreferrer"><Download size={15}/> Download full-text PDF</a></div>
+            <div className="bmc-detail-actions"><Link href="/doi/LSBMC-2025-001/read"><ArrowLeft size={15}/> Read full article</Link><a href={pdf} target="_blank" rel="noreferrer"><Download size={15}/> Download PDF</a></div>
             <section className="bmc-detail-section"><h2>Abstract</h2><p>{abstract}</p></section>
             <section className="bmc-detail-section"><h2>Article information</h2><dl className="bmc-article-dl"><div><dt>Article type</dt><dd>Review</dd></div><div><dt>Publication date</dt><dd>22 December 2025</dd></div><div><dt>Volume</dt><dd>1</dd></div><div><dt>DOI</dt><dd>10.0000/LSBMC.2025.001</dd></div></dl></section>
             <section className="bmc-detail-section"><h2>How to cite</h2><p className="bmc-citation">{authors}. {title}. 2025. doi:10.0000/LSBMC.2025.001.</p></section>
           </article>
           <aside className="bmc-detail-aside">
-            <div className="bmc-aside-card"><h3>Access this article</h3><p>Read or download the full-text article.</p><a href={pdf} target="_blank" rel="noreferrer"><Download size={15}/> Download PDF</a></div>
+            <div className="bmc-aside-card"><h3>Access this article</h3><p>Open the full paper in the article reading view.</p><Link href="/doi/LSBMC-2025-001/read">Read full article　→</Link><a href={pdf} target="_blank" rel="noreferrer"><Download size={15}/> Download PDF</a></div>
             <div className="bmc-aside-card"><h3>Explore more</h3><Link href="/articles">All articles</Link><Link href="/collections">Collections</Link><Link href="/volumes-issues">Volumes and issues</Link></div>
           </aside>
         </div>
