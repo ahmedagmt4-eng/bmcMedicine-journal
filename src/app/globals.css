@@ -417,3 +417,63 @@
 .bmc-brand-mark{display:flex;align-items:center;gap:5px;font-size:22px;font-weight:800;letter-spacing:-1px;color:#fff}
 .bmc-brand-mark:before{content:"";display:inline-block;width:17px;height:17px;background:linear-gradient(135deg,#19a7bb 0 49%,#f0df24 50% 100%);transform:skew(-5deg)}
 @media(max-width:700px){.bmc-cover-photo{flex:0 0 78px;width:78px;height:112px}.bmc-brand-mark{font-size:14px}.bmc-brand-mark:before{width:12px;height:12px}}
+
+/* Precision pass — BMC Medicine homepage proportions */
+:root{--green:#596d00;--pale:#eaf3f9;--line:#d8e2e7}
+.bmc-journal-banner{background:linear-gradient(100deg,#5c7000 0%,#637700 52%,#526500 100%)}
+.bmc-banner-inner{max-width:1280px;min-height:226px;padding-top:16px;padding-bottom:16px}
+.bmc-banner-title h1{font-size:30px;letter-spacing:-.65px}
+.bmc-institution{background:#4d6000;border-top:1px solid #718000}
+.bmc-journal-tabs{height:49px}
+.bmc-tabs-links{gap:34px!important}
+.overview-band{background:#eaf3f9;padding:38px 0 40px}
+.overview-layout{grid-template-columns:minmax(0,1.72fr) minmax(270px,.78fr);gap:72px}
+.overview-copy p{font-size:13px;line-height:1.58}
+.metrics h2{font-weight:700}
+.metric-row{padding:11px 0}
+.bmc-highlights{padding:42px 0 44px}
+.bmc-highlight-layout{grid-template-columns:minmax(0,2fr) minmax(245px,.9fr);gap:48px}
+.bmc-highlights .highlight-grid{gap:16px}
+.bmc-highlights .highlight-card{display:grid;grid-template-columns:43% minmax(0,1fr);min-height:222px;align-items:stretch;border-radius:4px}
+.bmc-highlights .highlight-image{height:100%;min-height:222px;background-size:cover;background-position:center}
+.bmc-highlights .highlight-text{padding:15px 14px;justify-content:flex-start}
+.bmc-highlights .highlight-text h3{font-size:16px;line-height:1.25}
+.bmc-highlights .highlight-text p{font-size:10.5px;line-height:1.48}
+.bmc-alert-card{margin-top:3px;padding:15px 48px 15px 15px;min-height:96px;background:#fff}
+.call-section{padding:42px 0 44px;background:#eff6fa}
+.call-card{min-height:196px;padding:18px 17px 15px;transition:box-shadow .2s ease,transform .2s ease}
+.call-card h3{font-size:17px;line-height:1.27}
+.latest-row{grid-template-columns:48px minmax(0,1fr) 132px;padding:20px 0;gap:16px}
+.latest-main h3{font-size:18px;line-height:1.28}
+.latest-thumb{width:132px;height:86px}
+.update-section{background:#f5f9fb}
+.site-footer{background:#003b50}
+@media(max-width:700px){
+ .bmc-banner-inner{min-height:174px;padding:12px}
+ .bmc-cover-photo{width:78px;height:112px;flex-basis:78px}
+ .bmc-banner-title h1{font-size:23px}
+ .bmc-journal-tabs{height:43px}
+ .bmc-tabs-links{gap:16px!important}
+ .overview-band{padding:24px 0 27px}
+ .overview-layout{grid-template-columns:minmax(0,1fr);gap:21px}
+ .overview-copy p{font-size:11px;line-height:1.5}
+ .metric-row{padding:9px 0}
+ .bmc-highlights{padding:27px 0 29px}
+ .bmc-highlight-layout{grid-template-columns:minmax(0,1fr);gap:16px}
+ .bmc-highlights .highlight-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .bmc-highlights .highlight-card{display:grid;grid-template-columns:41% minmax(0,1fr);min-height:196px}
+ .bmc-highlights .highlight-image{height:100%;min-height:196px}
+ .bmc-highlights .highlight-text{padding:9px 8px}
+ .bmc-highlights .highlight-text h3{font-size:12px;line-height:1.2;margin:5px 0}
+ .bmc-highlights .highlight-text p{font-size:9px;line-height:1.35}
+ .bmc-alert-card{min-height:70px;padding:11px 42px 11px 12px}
+ .bmc-alert-card h3{font-size:13px}
+ .bmc-alert-card p{font-size:10px}
+ .call-section{padding:27px 0}
+ .call-grid{grid-template-columns:1fr;gap:10px}
+ .call-card{min-height:0;padding:14px}
+ .call-card h3{font-size:16px}
+ .latest-row{grid-template-columns:25px minmax(0,1fr) 66px;gap:8px;padding:13px 0}
+ .latest-main h3{font-size:13px;line-height:1.25}
+ .latest-thumb{width:66px;height:58px}
+}
