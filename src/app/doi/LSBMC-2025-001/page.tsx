@@ -1,5 +1,7 @@
 import Link from "next/link";
+export const metadata = { title: "LSBMC-2025-001 | Article record", description: "Article record and full-text details for the LSBMC project." };
 export const dynamic = "force-static";
+export const dynamicParams = false;
 export default function ArticleDoiLandingPage() {
   return (
     <main style={{maxWidth:900,margin:"48px auto",padding:"0 22px",fontFamily:"Arial,sans-serif",color:"#243746"}}>
