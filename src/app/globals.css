@@ -410,3 +410,10 @@
  .bmc-tab-menu-button{display:none!important}
  .bmc-journal-tabs{height:43px;overflow:hidden}
 }
+
+/* Uploaded official-style BMC Medicine cover */
+.bmc-cover-photo{display:block!important;flex:0 0 110px;width:110px;height:155px;overflow:hidden;border:1px solid #e5e1d5;border-radius:3px;background:#fff;box-shadow:0 2px 7px #1d2a2430}
+.bmc-cover-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.bmc-brand-mark{display:flex;align-items:center;gap:5px;font-size:22px;font-weight:800;letter-spacing:-1px;color:#fff}
+.bmc-brand-mark:before{content:"";display:inline-block;width:17px;height:17px;background:linear-gradient(135deg,#19a7bb 0 49%,#f0df24 50% 100%);transform:skew(-5deg)}
+@media(max-width:700px){.bmc-cover-photo{flex:0 0 78px;width:78px;height:112px}.bmc-brand-mark{font-size:14px}.bmc-brand-mark:before{width:12px;height:12px}}
