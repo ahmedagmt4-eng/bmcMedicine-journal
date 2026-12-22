@@ -251,3 +251,110 @@
  .call-grid{grid-template-columns:1fr}
  .latest-thumb{width:82px;height:65px}
 }
+
+
+/* BMC Medicine home — closer reference layout */
+.sn-announcement{height:34px;display:flex;align-items:center;justify-content:center;gap:4px;background:#f7f9fa;border-bottom:3px solid #08798a;color:#40545c;font:11px Arial,sans-serif}
+.sn-announcement>span{color:#08798a}.sn-announcement a{text-decoration:underline;font-weight:700;color:#253f49}
+.sn-main-header{height:57px;padding:0 max(calc((100% - 1240px)/2),22px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #d8e0e3;background:#fff}
+.sn-wordmark{font:19px Arial,sans-serif;color:#143d4c;letter-spacing:-.45px}.sn-wordmark b{font-weight:900;letter-spacing:.2px}.sn-main-header>a:last-child{font-size:11px;color:#253c44}
+.sn-global-nav{height:47px;display:flex;align-items:center;gap:30px;padding:0 max(calc((100% - 1240px)/2),22px);border-bottom:1px solid #d4dfe3;background:#fff;color:#253e48;font:700 11px Arial,sans-serif}
+.sn-global-nav a,.sn-global-nav button{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.sn-global-nav button{border:0;border-left:1px solid #d3dfe3;background:#fff;padding:0 0 0 17px;color:inherit;font:inherit}
+.bmc-journal-banner{background:linear-gradient(108deg,#5b6d00 0%,#657800 48%,#536400 100%);color:#fff}
+.bmc-banner-inner{max-width:1240px;min-height:232px;margin:auto;padding:18px 22px;display:flex;align-items:center;gap:19px;position:relative}
+.bmc-cover-photo{width:110px;height:155px;flex:0 0 110px;background:#f7f5e9;border:2px solid #e9e8d9;border-radius:3px;box-shadow:0 2px 7px #1d2a2445;overflow:hidden}
+.bmc-cover-photo img{width:100%;height:100%;display:block;object-fit:cover}
+.bmc-banner-title{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.bmc-breadcrumb{font-size:11px;color:#f0f2dc;margin-bottom:15px}.bmc-breadcrumb a{text-decoration:underline}
+.bmc-banner-title h1{font:700 29px Arial,sans-serif;margin:0 0 16px;letter-spacing:-.4px;color:white}
+.bmc-banner-title>span{font-size:10px;margin-bottom:5px}.bmc-banner-title>b{font-size:12px;text-decoration:underline}
+.bmc-banner-actions{display:flex;align-items:center;gap:25px;margin-top:18px;font-size:11px;font-weight:700}
+.bmc-banner-actions a:first-child{display:inline-flex;align-items:center;gap:7px;background:#fff;color:#2c454c;border-radius:24px;padding:10px 17px}
+.bmc-banner-actions a:last-child{display:inline-flex;align-items:center;color:#fff;text-decoration:underline}
+.bmc-brand-mark{margin-left:auto;align-self:flex-start;font:800 21px Arial,sans-serif;letter-spacing:-1px;color:#fff;display:flex;align-items:center;gap:5px}
+.bmc-brand-mark:before{content:"";display:inline-block;width:17px;height:17px;background:linear-gradient(135deg,#00a5aa 0 48%,#e9d900 49% 100%)}
+.bmc-institution{height:43px;background:#4c5e00;color:#f4f5e8;display:flex;align-items:center;padding:0 max(calc((100% - 1240px)/2),22px);font-size:10px;font-weight:600}
+.bmc-institution a{text-decoration:underline}
+.bmc-journal-tabs{height:47px;background:#fff;border-bottom:1px solid #d3dfe3;color:#334850}
+.bmc-tabs-inner{max-width:1240px;margin:auto;padding:0 22px;height:100%;display:flex;align-items:stretch;gap:30px;font-size:11px;font-weight:700}
+.bmc-tab{position:relative;display:flex;align-items:center}.bmc-tab>button,.bmc-tabs-inner>a{display:flex;align-items:center;gap:7px;height:100%;border:0;background:transparent;color:inherit;font:inherit;white-space:nowrap}
+.bmc-tab:hover,.bmc-tabs-inner>a:hover{color:#006d86}
+.bmc-tab-menu{display:block;position:absolute;top:100%;left:-12px;z-index:20;width:215px;background:#fff;box-shadow:0 5px 14px #102b382b;border:1px solid #dce4e7;padding:6px 0}
+.bmc-tab-menu a{display:block;padding:11px 15px;font-size:11px;font-weight:500;color:#273d45}.bmc-tab-menu a:hover{background:#eaf4f8;color:#006b85}
+.bmc-tab-menu-button{display:none}
+.overview-band{background:#eaf4fa;padding:36px 0 40px}
+.overview-layout{max-width:1240px;grid-template-columns:minmax(0,1.75fr) minmax(260px,.82fr);gap:66px}
+.overview-copy h1{font-size:25px;line-height:1.2;margin:0 0 17px;font-weight:700;color:#252d32}
+.overview-copy p{font-size:13px;line-height:1.5;color:#26343a;max-width:780px;margin:0 0 10px}
+.metrics{background:transparent;border:0;border-radius:0;padding:0;box-shadow:none}
+.metrics h2{font-size:14px;border-bottom:1px solid #d5e3e9;padding:0 0 12px;margin:0 0 3px}
+.metric-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid #d5e3e9;font-size:11px}
+.metric-row b{font-size:12px;white-space:nowrap}.metric-row small{font-size:9px;font-weight:400}
+.editor{display:flex;align-items:center;gap:9px;border-top:1px solid #d8e4e8;padding-top:13px;margin-top:14px;font-size:11px}
+.editor-avatar{display:none}.editor>a{margin-left:0;color:#00647c}
+.bmc-highlights{padding:40px 0 42px;background:#fff}
+.bmc-highlight-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,.95fr);gap:48px;align-items:start}
+.bmc-highlights .section-heading{margin-bottom:16px}.bmc-highlights .section-heading h2{font-size:21px;margin:0}
+.bmc-highlights .highlight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.bmc-highlights .highlight-card{display:flex;flex-direction:column;border:1px solid #dce5e9;border-radius:4px;overflow:hidden;background:#eaf4f9;box-shadow:none}
+.bmc-highlights .highlight-image{height:112px;flex:none;background-size:cover;background-position:center}
+.bmc-highlights .highlight-text{padding:13px 14px 15px}
+.bmc-highlights .highlight-text h3{font:700 16px/1.23 Georgia,'Times New Roman',serif;margin:6px 0 7px;color:#20282c}
+.bmc-highlights .highlight-text p{font-size:11px;line-height:1.43;color:#35464d;margin:0}
+.bmc-alert-card{position:relative;border:1px solid #dce5e8;border-radius:4px;padding:14px 48px 14px 14px;min-height:92px}
+.bmc-alert-card h3{font:700 15px Georgia,serif;margin:0 0 6px}.bmc-alert-card p{font-size:11px;line-height:1.4;margin:0;color:#3c4c52}
+.bmc-alert-card>a{position:absolute;right:13px;top:18px;color:#1685a0}
+.call-section{background:#f0f6f9;padding:39px 0 42px}
+.call-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.call-card{background:#fff;border:1px solid #dce5e8;border-radius:3px;padding:17px;min-height:190px}
+.call-card h3{font:700 17px/1.25 Georgia,'Times New Roman',serif}
+.call-card p{font-size:11px;line-height:1.5}
+.latest-row{display:grid;grid-template-columns:42px minmax(0,1fr) 130px;gap:15px;align-items:center;border-bottom:1px solid #dce4e7;padding:18px 0}
+.latest-number{font:24px Georgia,serif;color:#9aa8a9}
+.latest-main h3{font:700 17px/1.25 Georgia,'Times New Roman',serif;color:#006078;margin:5px 0}
+.latest-main p{font-size:11px;color:#56666c;margin:5px 0}
+.latest-thumb{width:130px;height:82px;background-size:cover;background-position:center;border-radius:3px}
+.update-section{background:#f7fafb;padding:39px 0}
+.journal-info{background:#fff;padding:40px 0}
+.newsletter{background:#eaf4f8}
+.site-footer{background:#00384f}
+@media(max-width:700px){
+ .sn-announcement{height:auto;min-height:34px;padding:7px 8px;font-size:9px;text-align:center;line-height:1.3}
+ .sn-main-header{height:49px;padding:0 12px}.sn-wordmark{font-size:16px}
+ .sn-global-nav{height:40px;padding:0 11px;gap:15px;overflow-x:auto;white-space:nowrap;font-size:9px}
+ .sn-global-nav button{font-size:9px;padding-left:10px}
+ .bmc-banner-inner{min-height:174px;padding:13px 12px;gap:12px}
+ .bmc-cover-photo{width:78px;height:112px;flex-basis:78px}
+ .bmc-banner-title h1{font-size:23px;margin-bottom:12px}
+ .bmc-breadcrumb{font-size:9px;margin-bottom:10px}
+ .bmc-banner-title>span{font-size:9px}.bmc-banner-title>b{font-size:10px}
+ .bmc-banner-actions{gap:12px;margin-top:12px;font-size:9px}
+ .bmc-banner-actions a:first-child{padding:8px 10px}
+ .bmc-brand-mark{font-size:13px;position:absolute;right:12px;top:13px}.bmc-brand-mark:before{width:12px;height:12px}
+ .bmc-institution{height:auto;min-height:37px;padding:7px 12px;font-size:8px;line-height:1.4}
+ .bmc-journal-tabs{height:43px;overflow-x:auto}
+ .bmc-tabs-inner{padding:0 12px;gap:17px;min-width:max-content;font-size:9px}
+ .bmc-tab-menu{width:190px}
+ .overview-band{padding:24px 0 27px}
+ .overview-layout{grid-template-columns:1fr;gap:22px}
+ .overview-copy h1{font-size:21px;margin-bottom:12px}
+ .overview-copy p{font-size:11px;line-height:1.48}
+ .metrics h2{font-size:12px}.metric-row{font-size:10px;padding:9px 0}.metric-row b{font-size:11px}
+ .bmc-highlights{padding:26px 0 28px}
+ .bmc-highlight-layout{grid-template-columns:1fr;gap:17px}
+ .bmc-highlights .section-heading h2{font-size:19px}
+ .bmc-highlights .highlight-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .bmc-highlights .highlight-image{height:75px}
+ .bmc-highlights .highlight-text{padding:9px}
+ .bmc-highlights .highlight-text h3{font-size:12px;line-height:1.2}
+ .bmc-highlights .highlight-text p{font-size:9px;line-height:1.35}
+ .bmc-alert-card{min-height:70px}
+ .call-section{padding:27px 0}
+ .call-grid{grid-template-columns:1fr;gap:10px}
+ .call-card{min-height:0;padding:14px}
+ .call-card h3{font-size:16px}
+ .latest-row{grid-template-columns:26px minmax(0,1fr) 72px;gap:8px;padding:14px 0}
+ .latest-number{font-size:17px}.latest-main h3{font-size:13px}
+ .latest-thumb{width:72px;height:62px}
+ .update-section{padding:27px 0}
+}
