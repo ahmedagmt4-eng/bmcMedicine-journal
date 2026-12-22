@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { Search, Menu, X, ChevronDown, ArrowUpRight, Bell, BookOpen, FileText, Globe2, Download, ExternalLink } from "lucide-react";
+import { Search, Menu, X, ChevronDown, ArrowUpRight, Bell, BookOpen, FileText, Globe2, Download, ExternalLink, Bookmark, ShoppingCart } from "lucide-react";
 
 const articles=[
  {type:"Research",title:"Intention of UK residents to wear facemasks and practise social distancing during the next respiratory virus pandemic",summary:"Research examining public intentions around protective behaviours during a future respiratory virus pandemic.",authors:"David R M Smith · John Buckell · Koen B Pouwels",date:"22 December 2026",number:"756",image:"https://media.springernature.com/w714h471/springer-static/image/art%3A10.1186%2Fs12916-026-05129-8/MediaObjects/12916_2026_5129_Fig1_HTML.png"},
@@ -27,8 +27,8 @@ export default function Home(){
  const filtered=useMemo(()=>articles.filter(a=>(a.title+" "+a.authors+" "+a.summary).toLowerCase().includes(query.toLowerCase())),[query]);
  return <main>
   <div className="sn-announcement"><span>ⓘ</span> BMC journals have moved to Springer Nature Link. <a href="#journal-info">Learn more about website changes.</a></div>
-  <header className="sn-main-header"><Link href="/" className="sn-wordmark"><b>SPRINGER NATURE</b> Link</Link><Link href="/track-research">Log in</Link></header>
-  <div className="sn-global-nav"><Link href="/journal-finder">Find a journal</Link><Link href="/publish">Publish with us</Link><Link href="/track-research">Track your research</Link><button onClick={()=>setSearchOpen(!searchOpen)}><Search size={17}/> Search</button><Link href="/saved-research">♧ Saved research</Link><Link href="/cart">🛒 Cart</Link></div>
+  <header className="sn-main-header"><Link href="/" className="sn-wordmark"><span className="sn-brand-symbol">S</span><span><b>SPRINGER NATURE</b> Link</span></Link><Link href="/track-research">Log in</Link></header>
+  <div className="sn-global-nav"><Link href="/journal-finder">Find a journal</Link><Link href="/publish">Publish with us</Link><Link href="/track-research">Track your research</Link><button onClick={()=>setSearchOpen(!searchOpen)}><Search size={17}/> Search</button><Link href="/saved-research"><Bookmark size={15}/> Saved research</Link><Link href="/cart"><ShoppingCart size={16}/> Cart</Link></div>
   {searchOpen&&<div className="search-panel"><div className="wide search-inner"><Search size={20}/><input autoFocus placeholder="Search by keyword or author" value={query} onChange={e=>setQuery(e.target.value)}/><button onClick={()=>setSearchOpen(false)}>Close</button></div>{query&&<div className="wide search-results">{filtered.map(a=><a href="#latest" key={a.title}>{a.title}</a>)}</div>}</div>}
   <section className="bmc-journal-banner"><div className="bmc-banner-inner">
     <div className="bmc-cover-photo"><img src="/images/12916.webp" alt="BMC Medicine journal cover" /></div>
