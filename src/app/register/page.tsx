@@ -7,7 +7,7 @@ export default function RegisterPage(){
  const [message,setMessage]=useState("");const [busy,setBusy]=useState(false);
  async function submit(e:React.FormEvent<HTMLFormElement>){
   e.preventDefault();setBusy(true);setMessage("");
-  try{const supabase=createClient();const {error}=await supabase.auth.signUp({email,password,options:{data:{full_name:name},emailRedirectTo:process.env.NEXT_PUBLIC_SITE_URL}});if(error)throw error;setMessage("Registration received. Check your email to confirm your address. New accounts receive the author role.");}
+  try{const supabase=createClient();const {error}=await supabase.auth.signUp({email,password,options:{data:{full_name:name},emailRedirectTo:(process.env.NEXT_PUBLIC_SITE_URL||window.location.origin)+"/auth/callback"}});if(error)throw error;setMessage("Registration received. Check your email to confirm your address. New accounts receive the author role.");}
   catch(err){setMessage(err instanceof Error?err.message:"Unable to register.");}
   finally{setBusy(false);}
  }
