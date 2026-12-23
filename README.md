@@ -1,6 +1,9 @@
 # Springer Nature Link — Academic Website Prototype
 
-A responsive, static academic publishing and research-discovery website built with Next.js 15, TypeScript and React. Content and files are maintained directly in this GitHub repository; Vercel can deploy each commit automatically.
+A responsive static academic publishing and research-discovery website built with Next.js 15, TypeScript and React. Content and files are maintained directly in this GitHub repository.
+
+## Production domain
+The intended public domain is **https://linkspringerbmc.com**. The Vercel project must have this exact domain assigned to the Production environment, with DNS records pointing to Vercel. The GitHub `main` branch is the production deployment source.
 
 ## Project architecture
 - Static pages and local content stored in the repository.
@@ -10,16 +13,20 @@ A responsive, static academic publishing and research-discovery website built wi
 
 ## Main pages
 - Home: `/`
-- Journal finder: `/journal-finder`
-- Publish with us: `/publish`
-- Track research (static information page): `/track-research`
-- BMC Medicine journal profile: `/journal/bmc-medicine`
 - Articles: `/articles`
+- Article detail: `/articles/{slug}`
+- Article identifier landing page: `/doi/{identifier}`
+- Article reading page: `/doi/{identifier}/read`
 - Collections: `/collections`
 - Volumes and issues: `/volumes-issues`
 - Online first: `/online-first`
-- About, editorial board, editorial policies and ethics pages: `/about/*`
-- Books, subjects, calls for papers, saved research and cart: linked from the homepage.
+- Journal information: `/about/*`
+
+## Add an article
+1. Upload the PDF to `public/articles/`.
+2. Add its metadata to `src/data/articles.ts`, including a unique title, authors, type, date, volume, abstract, `pdfPath`, and a unique project `identifier`.
+3. Use a unique project identifier for the site's internal DOI-style display. It is not a registered DOI unless separately registered with an authorized DOI registration agency.
+4. Commit and push to `main`. The connected Vercel project should build and deploy the commit to the production domain.
 
 ## Run locally
 1. Install Node.js 20 or newer.
@@ -27,11 +34,5 @@ A responsive, static academic publishing and research-discovery website built wi
 3. Run `npm run dev`.
 4. Open `http://localhost:3000`.
 
-## Add an article
-1. Upload the PDF to `public/articles/`.
-2. Add the article metadata to the static article data/page file under `src/app/articles/`.
-3. Set the PDF path to `/articles/your-file-name.pdf`.
-4. Commit and push to `main`; Vercel deploys automatically when connected.
-
-## Important status and accuracy notes
-This is a design and navigation prototype. Sample article records, authors, dates, journal metrics, calls for papers, book covers and editorial details are illustrative unless replaced with verified material. The project does not provide live journal recommendation, open-access funding eligibility, manuscript tracking, account sign-in, saved-user data, shopping checkout, manuscript submission or peer-review services. No indexing, impact factor, ISSN or DOI registration status should be claimed without official verification. Third-party names, logos, imagery and content must only be used within the permissions and project scope that apply.
+## Project status and accuracy
+This is an independent website prototype. Sample journal information and article metadata must be verified before being represented as factual publication records. The project does not itself provide journal acceptance, peer review, official indexing, or DOI registration. Third-party names, logos and content must only be used within the permissions and project scope that apply.
