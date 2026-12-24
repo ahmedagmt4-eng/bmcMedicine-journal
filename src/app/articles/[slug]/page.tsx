@@ -4,7 +4,7 @@ import {articles,articleSlug} from "@/data/articles";
 import {ArrowLeft,ExternalLink,Share2,FileText,Download} from "lucide-react";
 export function generateStaticParams(){return [...articles.map(a=>({slug:articleSlug(a.title)})),{slug:"low-dose-computed-tomography"},{slug:"strengthening-medication-safety-mental-health-hospitals"}];}
 export default async function ArticleDetail({params}:{params:Promise<{slug:string}>}){
- const {slug}=await params;const article=articles.find(a=>articleSlug(a.title)===slug)||(slug==="low-dose-computed-tomography"?articles.find(a=>a.title.startsWith("The Impact of Low-Dose Computed Tomography Protocols")):slug==="strengthening-medication-safety-mental-health-hospitals"?articles.find(a=>a.identifier==="LSBMC-2025-010"):undefined);if(!article)notFound();
+ const {slug}=await params;const article=articles.find(a=>articleSlug(a.title)===slug)||(slug==="low-dose-computed-tomography"?articles.find(a=>a.title.startsWith("The Impact of Low-Dose Computed Tomography Protocols")):slug==="strengthening-medication-safety-mental-health-hospitals"?articles.find(a=>a.identifier==="LSBMC-2025-003"):undefined);if(!article)notFound();
  const citation=article.authors+". "+article.title+". "+article.date+". "+(article.doi?"doi: "+article.doi:"");
  return <main className="bmc-articles-page"><div className="sn-announcement">●　BMC journals have moved to Springer Nature Link. <a href="https://link.springer.com/">Learn more about website changes.</a></div>
  <header className="sn-main-header"><Link href="/" className="sn-wordmark"><b>SPRINGER NATURE</b> Link</Link><a href="/track-research">Log in</a></header>
