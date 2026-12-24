@@ -16,7 +16,7 @@ The intended public domain is **https://linkspringerbmc.com**. The Vercel projec
 - Articles: `/articles`
 - Article detail: `/articles/{slug}`
 - Article identifier landing page: `/doi/{identifier}`
-- Article reading page: `/doi/{identifier}/read`
+- Article reading page: `/doi/{identifier}/read` (generated for every article record with an identifier and PDF path)
 - Collections: `/collections`
 - Volumes and issues: `/volumes-issues`
 - Online first: `/online-first`
